@@ -3,7 +3,7 @@ import { ArrowRight, ChevronDown, DownloadIcon } from "lucide-react";
 import Typing from "./hero/Typing.jsx";
 import MotionParticles from "./hero/MotionParticles.jsx";
 import Reveal from "./scrollAnimation/Reveal.jsx";
-import myResume from "../assets/Rupams-resume.pdf";
+import myResume from "../assets/Rupams-resume2.pdf";
 import myPic from "../assets/myPic2.png";
 
 const Hero = () => {
